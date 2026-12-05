@@ -30,14 +30,14 @@ Background: M.Sc. Computer Science (Ontario Tech, 4.0 GPA), thesis *Parsing Gene
 
 **[Precision AI](https://github.com/Precision-AI-Inc)**: public releases from my work there, also on [Hugging Face](https://huggingface.co/precisionaiinc).
 
-| Repo | What it is | Links |
-|---|---|---|
-| [agrieval](https://github.com/Precision-AI-Inc/agrieval) | Agricultural embedding evaluation API | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agrieval?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agrieval/) |
-| [agritune](https://github.com/Precision-AI-Inc/agritune) | Train and evaluate segmentation decoders<br>on frozen ViT encoder features | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agritune?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agritune/) |
-| [agriemb](https://github.com/Precision-AI-Inc/agriemb) | Examples for the Precision AI embedding public release | - |
-| [agristress&#8209;utils](https://github.com/Precision-AI-Inc/agristress-utils) | Utilities for the AgriStress dataset | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agristress-utils?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agristress-utils/)<br>[AgriStress&#8209;500 dataset](https://huggingface.co/datasets/precisionaiinc/AgriStress-500) |
-| [magnidata](https://github.com/Precision-AI-Inc/magnidata) | Data visualization tool | [**Try the live demo**](https://huggingface.co/spaces/precisionaiinc/magnidata) |
-| [pace](https://github.com/Precision-AI-Inc/pace) | Experiment logging and forecaster | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-pace?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-pace/) |
+|  | Repo | What it is | Links |
+|---|---|---|---|
+| <a href="https://github.com/Precision-AI-Inc/agrieval"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [agrieval](https://github.com/Precision-AI-Inc/agrieval) | Agricultural embedding evaluation API | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agrieval?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agrieval/) |
+| <a href="https://github.com/Precision-AI-Inc/agritune"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [agritune](https://github.com/Precision-AI-Inc/agritune) | Train and evaluate segmentation decoders<br>on frozen ViT encoder features | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agritune?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agritune/) |
+| <a href="https://github.com/Precision-AI-Inc/agriemb"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [agriemb](https://github.com/Precision-AI-Inc/agriemb) | Examples for the Precision AI embedding public release | - |
+| <a href="https://github.com/Precision-AI-Inc/agristress-utils"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [agristress&#8209;utils](https://github.com/Precision-AI-Inc/agristress-utils) | Utilities for the AgriStress dataset | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agristress-utils?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agristress-utils/)<br>[AgriStress&#8209;500 dataset](https://huggingface.co/datasets/precisionaiinc/AgriStress-500) |
+| <a href="https://github.com/Precision-AI-Inc/magnidata"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [magnidata](https://github.com/Precision-AI-Inc/magnidata) | Data visualization tool | [**Try the live demo**](https://huggingface.co/spaces/precisionaiinc/magnidata) |
+| <a href="https://github.com/Precision-AI-Inc/pace"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [pace](https://github.com/Precision-AI-Inc/pace) | Experiment logging and forecaster | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-pace?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-pace/) |
 
 <a href="https://github.com/Lombo-Forge"><img src="assets/banners/lombo-forge.png" alt="Lombo Forge" width="100%"></a>
 
