@@ -6,7 +6,11 @@ ROOT = os.path.join(os.path.dirname(__file__), "..")
 BASE = "https://datlombardo.ca/"
 PAGES = [("", "index.html", "1.0"), ("lifeStory.html", "lifeStory.html", "0.7"), ("vitae.html", "vitae.html", "0.7"),
          ("development.html", "development.html", "0.7"), ("publications.html", "publications.html", "0.7"),
-         ("MScThesis.html", "MScThesis.html", "0.7")]
+         ("MScThesis.html", "MScThesis.html", "0.7"),
+         ("lombotv.html", "lombotv.html", "0.7"), ("notes.html", "notes.html", "0.6"),
+         ("note-never-trust-a-smaller-file.html", "note-never-trust-a-smaller-file.html", "0.5"),
+         ("note-paths-that-never-change.html", "note-paths-that-never-change.html", "0.5"),
+         ("note-one-repo-seventeen-apps.html", "note-one-repo-seventeen-apps.html", "0.5")]
 
 
 def lastmod(path):
