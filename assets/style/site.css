@@ -843,3 +843,13 @@ main.page {
 .release-strip a b { font-weight: 700; }
 .release-strip a:hover { text-decoration: none; color: var(--accent); }
 .release-strip time { padding: 0.15rem 0.55rem; border-radius: 999px; background: var(--accent-soft); color: var(--text-muted); font-size: 0.78rem; white-space: nowrap; }
+
+/* Development page: Precision AI spotlight (live demo, dataset) */
+.spotlight { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr)); gap: 1rem; margin: 0 0 1rem; }
+.spot { display: flex; flex-direction: column; gap: 0.3rem; padding: 1.2rem 1.4rem; border-radius: var(--radius); border: 1px solid var(--border-strong); background: linear-gradient(150deg, var(--surface-2), var(--surface)); color: var(--text); transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease; }
+.spot:hover { text-decoration: none; transform: translateY(-3px); border-color: var(--accent); box-shadow: var(--accent-glow); }
+.spot-kicker { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent-2); }
+.spot-title { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.02em; }
+.spot-title::after { content: " \2197"; color: var(--accent-2); font-size: 1rem; }
+.spot-sub { color: var(--text-muted); font-size: 0.95rem; }
+@media (prefers-reduced-motion: reduce) { .spot { transition: none; } }
