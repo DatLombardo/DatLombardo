@@ -24,47 +24,6 @@ I take AI from an idea to a product running in production, and own every step in
 
 Background: M.Sc. Computer Science (Ontario Tech, 4.0 GPA), thesis *Parsing Genetic Models*. Former sessional lecturer: three CS courses and 350+ students.
 
-## Open source
-
-<a href="https://github.com/Precision-AI-Inc"><img src="assets/banners/precision-ai.png" alt="Precision AI" width="100%"></a>
-
-**[Precision AI](https://github.com/Precision-AI-Inc)**: public releases from my work there, also on [Hugging Face](https://huggingface.co/precisionaiinc).
-
-|  | Repo | What it is | Links |
-|---|---|---|---|
-| <a href="https://github.com/Precision-AI-Inc/agrieval"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [agrieval](https://github.com/Precision-AI-Inc/agrieval) | Agricultural embedding evaluation API | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agrieval?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agrieval/) |
-| <a href="https://github.com/Precision-AI-Inc/agritune"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [agritune](https://github.com/Precision-AI-Inc/agritune) | Train and evaluate segmentation decoders<br>on frozen ViT encoder features | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agritune?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agritune/) |
-| <a href="https://github.com/Precision-AI-Inc/agriemb"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [agriemb](https://github.com/Precision-AI-Inc/agriemb) | Examples for the Precision AI embedding public release | - |
-| <a href="https://github.com/Precision-AI-Inc/agristress-utils"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [agristress&#8209;utils](https://github.com/Precision-AI-Inc/agristress-utils) | Utilities for the AgriStress dataset | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agristress-utils?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agristress-utils/)<br>[AgriStress&#8209;500 dataset](https://huggingface.co/datasets/precisionaiinc/AgriStress-500) |
-| <a href="https://github.com/Precision-AI-Inc/magnidata"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [magnidata](https://github.com/Precision-AI-Inc/magnidata) | Data visualization tool | [**Try the live demo**](https://huggingface.co/spaces/precisionaiinc/magnidata) |
-| <a href="https://github.com/Precision-AI-Inc/pace"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [pace](https://github.com/Precision-AI-Inc/pace) | Experiment logging and forecaster | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-pace?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-pace/) |
-
-<a href="https://github.com/Lombo-Forge"><img src="assets/banners/lombo-forge.png" alt="Lombo Forge" width="100%"></a>
-
-**[Lombo Forge](https://github.com/Lombo-Forge)**: one of my side projects, and one I've had a lot of fun working on: small apps for Jellyfin media servers. Each one started as a feature for my personal media server, and I've pulled them out so anyone can use them. There is nothing that makes me happier than sharing my work with others and saving someone else the time and effort!
-
-|  | Repo | What it is |
-|---|---|---|
-| <a href="https://github.com/Lombo-Forge/lombo-shrink"><img src="assets/forge/icons/lombo-shrink.png" alt="" width="64"></a> | [lombo-shrink](https://github.com/Lombo-Forge/lombo-shrink) | Re-encode a library to H.265 on your PC's GPU, then swap files in safely |
-| <a href="https://github.com/Lombo-Forge/lombo-tier"><img src="assets/forge/icons/lombo-tier.png" alt="" width="64"></a> | [lombo-tier](https://github.com/Lombo-Forge/lombo-tier) | Move titles between SSD and HDD based on what people watch |
-| <a href="https://github.com/Lombo-Forge/lombo-nap"><img src="assets/forge/icons/lombo-nap.png" alt="" width="64"></a> | [lombo-nap](https://github.com/Lombo-Forge/lombo-nap) | Asks "Still watching?" and shows what woke your sleeping disks |
-| <a href="https://github.com/Lombo-Forge/lombo-nudge"><img src="assets/forge/icons/lombo-nudge.png" alt="" width="64"></a> | [lombo-nudge](https://github.com/Lombo-Forge/lombo-nudge) | Finds approved Seerr requests that never arrived, and says why |
-| <a href="https://github.com/Lombo-Forge/lombo-vault"><img src="assets/forge/icons/lombo-vault.png" alt="" width="64"></a> | [lombo-vault](https://github.com/Lombo-Forge/lombo-vault) | Encrypted config backups with a restore drill |
-| <a href="https://github.com/Lombo-Forge/lombo-farewell"><img src="assets/forge/icons/lombo-farewell.png" alt="" width="64"></a> | [lombo-farewell](https://github.com/Lombo-Forge/lombo-farewell) | Leaving soon collection for titles scheduled for deletion |
-| <a href="https://github.com/Lombo-Forge/lombo-visa"><img src="assets/forge/icons/lombo-visa.png" alt="" width="64"></a> | [lombo-visa](https://github.com/Lombo-Forge/lombo-visa) | Blocks new sign-ins from abroad, with travel windows |
-| <a href="https://github.com/Lombo-Forge/lombo-gate"><img src="assets/forge/icons/lombo-gate.png" alt="" width="64"></a> | [lombo-gate](https://github.com/Lombo-Forge/lombo-gate) | Approves small Seerr requests by itself and holds big TV requests for the admin |
-| <a href="https://github.com/Lombo-Forge/lombo-hangup"><img src="assets/forge/icons/lombo-hangup.png" alt="" width="64"></a> | [lombo-hangup](https://github.com/Lombo-Forge/lombo-hangup) | Frees Live TV tuner slots Jellyfin keeps open after the viewer has gone |
-| <a href="https://github.com/Lombo-Forge/lombo-saga"><img src="assets/forge/icons/lombo-saga.png" alt="" width="64"></a> | [lombo-saga](https://github.com/Lombo-Forge/lombo-saga) | Keeps Kavita collections for book series filled, from rules you write |
-| <a href="https://github.com/Lombo-Forge/lombo-audit"><img src="assets/forge/icons/lombo-audit.png" alt="" width="64"></a> | [lombo-audit](https://github.com/Lombo-Forge/lombo-audit) | Read-only library audit: missing episodes, duplicates, low bitrate, no English, transcodes |
-| <a href="https://github.com/Lombo-Forge/lombo-idle"><img src="assets/forge/icons/lombo-idle.png" alt="" width="64"></a> | [lombo-idle](https://github.com/Lombo-Forge/lombo-idle) | Finds Jellyfin accounts nobody has used for months, warns, and can disable them |
-| <a href="https://github.com/Lombo-Forge/lombo-invite"><img src="assets/forge/icons/lombo-invite.png" alt="" width="64"></a> | [lombo-invite](https://github.com/Lombo-Forge/lombo-invite) | Invite links: a friend picks a name, a PIN and a profile picture |
-| <a href="https://github.com/Lombo-Forge/lombo-genres"><img src="assets/forge/icons/lombo-genres.png" alt="" width="64"></a> | [lombo-genres](https://github.com/Lombo-Forge/lombo-genres) | One Jellyfin collection per genre, so TV apps can browse by genre |
-| <a href="https://github.com/Lombo-Forge/lombo-subs"><img src="assets/forge/icons/lombo-subs.png" alt="" width="64"></a> | [lombo-subs](https://github.com/Lombo-Forge/lombo-subs) | Asks Bazarr to search again for titles that have gone without subtitles |
-| <a href="https://github.com/Lombo-Forge/lombo-wrapped"><img src="assets/forge/icons/lombo-wrapped.png" alt="" width="64"></a> | [lombo-wrapped](https://github.com/Lombo-Forge/lombo-wrapped) | Monthly and yearly viewing summary, posted to Discord or any webhook |
-| <a href="https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf"><img src="assets/forge/icons/jellyfin-plugin-lomboshelf.png" alt="" width="64"></a> | [jellyfin-plugin-lomboshelf](https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf) | Streaming-style Home shelf, collection rows and theme for Jellyfin, as a plugin |
-
-More, with language breakdowns, on the [Development page](https://datlombardo.ca/development.html).
-
 ## Tech
 
 **ML & AI**<br>
@@ -159,6 +118,47 @@ More, with language breakdowns, on the [Development page](https://datlombardo.ca
 ![Pyright](https://img.shields.io/badge/Pyright-3776AB)
 ![pre-commit](https://img.shields.io/badge/pre--commit-FAB040?logo=precommit&logoColor=black)
 ![Sphinx](https://img.shields.io/badge/Sphinx-0A507A)
+
+## Open source
+
+<a href="https://github.com/Precision-AI-Inc"><img src="assets/banners/precision-ai.png" alt="Precision AI" width="100%"></a>
+
+**[Precision AI](https://github.com/Precision-AI-Inc)**: public releases from my work there, also on [Hugging Face](https://huggingface.co/precisionaiinc).
+
+|  | Repo | What it is | Links |
+|---|---|---|---|
+| <a href="https://github.com/Precision-AI-Inc/agrieval"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [agrieval](https://github.com/Precision-AI-Inc/agrieval) | Agricultural embedding evaluation API | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agrieval?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agrieval/) |
+| <a href="https://github.com/Precision-AI-Inc/agritune"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [agritune](https://github.com/Precision-AI-Inc/agritune) | Train and evaluate segmentation decoders<br>on frozen ViT encoder features | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agritune?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agritune/) |
+| <a href="https://github.com/Precision-AI-Inc/agriemb"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [agriemb](https://github.com/Precision-AI-Inc/agriemb) | Examples for the Precision AI embedding public release | - |
+| <a href="https://github.com/Precision-AI-Inc/agristress-utils"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [agristress&#8209;utils](https://github.com/Precision-AI-Inc/agristress-utils) | Utilities for the AgriStress dataset | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agristress-utils?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agristress-utils/)<br>[AgriStress&#8209;500 dataset](https://huggingface.co/datasets/precisionaiinc/AgriStress-500) |
+| <a href="https://github.com/Precision-AI-Inc/magnidata"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [magnidata](https://github.com/Precision-AI-Inc/magnidata) | Data visualization tool | [**Try the live demo**](https://huggingface.co/spaces/precisionaiinc/magnidata) |
+| <a href="https://github.com/Precision-AI-Inc/pace"><img src="assets/logos/precisionai-mark.png" alt="" width="48"></a> | [pace](https://github.com/Precision-AI-Inc/pace) | Experiment logging and forecaster | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-pace?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-pace/) |
+
+<a href="https://github.com/Lombo-Forge"><img src="assets/banners/lombo-forge.png" alt="Lombo Forge" width="100%"></a>
+
+**[Lombo Forge](https://github.com/Lombo-Forge)**: one of my side projects, and one I've had a lot of fun working on: small apps for Jellyfin media servers. Each one started as a feature for my personal media server, and I've pulled them out so anyone can use them. There is nothing that makes me happier than sharing my work with others and saving someone else the time and effort!
+
+|  | Repo | What it is |
+|---|---|---|
+| <a href="https://github.com/Lombo-Forge/lombo-shrink"><img src="assets/forge/icons/lombo-shrink.png" alt="" width="64"></a> | [lombo-shrink](https://github.com/Lombo-Forge/lombo-shrink) | Re-encode a library to H.265 on your PC's GPU, then swap files in safely |
+| <a href="https://github.com/Lombo-Forge/lombo-tier"><img src="assets/forge/icons/lombo-tier.png" alt="" width="64"></a> | [lombo-tier](https://github.com/Lombo-Forge/lombo-tier) | Move titles between SSD and HDD based on what people watch |
+| <a href="https://github.com/Lombo-Forge/lombo-nap"><img src="assets/forge/icons/lombo-nap.png" alt="" width="64"></a> | [lombo-nap](https://github.com/Lombo-Forge/lombo-nap) | Asks "Still watching?" and shows what woke your sleeping disks |
+| <a href="https://github.com/Lombo-Forge/lombo-nudge"><img src="assets/forge/icons/lombo-nudge.png" alt="" width="64"></a> | [lombo-nudge](https://github.com/Lombo-Forge/lombo-nudge) | Finds approved Seerr requests that never arrived, and says why |
+| <a href="https://github.com/Lombo-Forge/lombo-vault"><img src="assets/forge/icons/lombo-vault.png" alt="" width="64"></a> | [lombo-vault](https://github.com/Lombo-Forge/lombo-vault) | Encrypted config backups with a restore drill |
+| <a href="https://github.com/Lombo-Forge/lombo-farewell"><img src="assets/forge/icons/lombo-farewell.png" alt="" width="64"></a> | [lombo-farewell](https://github.com/Lombo-Forge/lombo-farewell) | Leaving soon collection for titles scheduled for deletion |
+| <a href="https://github.com/Lombo-Forge/lombo-visa"><img src="assets/forge/icons/lombo-visa.png" alt="" width="64"></a> | [lombo-visa](https://github.com/Lombo-Forge/lombo-visa) | Blocks new sign-ins from abroad, with travel windows |
+| <a href="https://github.com/Lombo-Forge/lombo-gate"><img src="assets/forge/icons/lombo-gate.png" alt="" width="64"></a> | [lombo-gate](https://github.com/Lombo-Forge/lombo-gate) | Approves small Seerr requests by itself and holds big TV requests for the admin |
+| <a href="https://github.com/Lombo-Forge/lombo-hangup"><img src="assets/forge/icons/lombo-hangup.png" alt="" width="64"></a> | [lombo-hangup](https://github.com/Lombo-Forge/lombo-hangup) | Frees Live TV tuner slots Jellyfin keeps open after the viewer has gone |
+| <a href="https://github.com/Lombo-Forge/lombo-saga"><img src="assets/forge/icons/lombo-saga.png" alt="" width="64"></a> | [lombo-saga](https://github.com/Lombo-Forge/lombo-saga) | Keeps Kavita collections for book series filled, from rules you write |
+| <a href="https://github.com/Lombo-Forge/lombo-audit"><img src="assets/forge/icons/lombo-audit.png" alt="" width="64"></a> | [lombo-audit](https://github.com/Lombo-Forge/lombo-audit) | Read-only library audit: missing episodes, duplicates, low bitrate, no English, transcodes |
+| <a href="https://github.com/Lombo-Forge/lombo-idle"><img src="assets/forge/icons/lombo-idle.png" alt="" width="64"></a> | [lombo-idle](https://github.com/Lombo-Forge/lombo-idle) | Finds Jellyfin accounts nobody has used for months, warns, and can disable them |
+| <a href="https://github.com/Lombo-Forge/lombo-invite"><img src="assets/forge/icons/lombo-invite.png" alt="" width="64"></a> | [lombo-invite](https://github.com/Lombo-Forge/lombo-invite) | Invite links: a friend picks a name, a PIN and a profile picture |
+| <a href="https://github.com/Lombo-Forge/lombo-genres"><img src="assets/forge/icons/lombo-genres.png" alt="" width="64"></a> | [lombo-genres](https://github.com/Lombo-Forge/lombo-genres) | One Jellyfin collection per genre, so TV apps can browse by genre |
+| <a href="https://github.com/Lombo-Forge/lombo-subs"><img src="assets/forge/icons/lombo-subs.png" alt="" width="64"></a> | [lombo-subs](https://github.com/Lombo-Forge/lombo-subs) | Asks Bazarr to search again for titles that have gone without subtitles |
+| <a href="https://github.com/Lombo-Forge/lombo-wrapped"><img src="assets/forge/icons/lombo-wrapped.png" alt="" width="64"></a> | [lombo-wrapped](https://github.com/Lombo-Forge/lombo-wrapped) | Monthly and yearly viewing summary, posted to Discord or any webhook |
+| <a href="https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf"><img src="assets/forge/icons/jellyfin-plugin-lomboshelf.png" alt="" width="64"></a> | [jellyfin-plugin-lomboshelf](https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf) | Streaming-style Home shelf, collection rows and theme for Jellyfin, as a plugin |
+
+More, with language breakdowns, on the [Development page](https://datlombardo.ca/development.html).
 
 ## Support
 
