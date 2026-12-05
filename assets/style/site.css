@@ -139,9 +139,11 @@ h1, h2, h3 {
   background: var(--ember-grad);
 }
 
-@media (max-width: 44rem) {
+/* Wrap the links under the name before they run off the side (5 links need ~840px in one row). */
+@media (max-width: 54rem) {
   .nav-inner { flex-wrap: wrap; padding: 0.6rem 1rem; }
-  .nav-links { width: 100%; overflow-x: auto; padding-bottom: 0.25rem; }
+  .site-nav nav { width: 100%; }
+  .nav-links { flex-wrap: wrap; padding-bottom: 0.25rem; }
 }
 
 /* --------------------------------------------------------------------------
@@ -772,7 +774,7 @@ main.page {
 .org-head h2 { margin: 0; font-size: 1.6rem; }
 .org-blurb { color: var(--text-muted); max-width: var(--maxw-prose); margin: 0 0 1.5rem; }
 
-.repo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr)); gap: 1rem; }
+.repo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(20rem, 100%), 1fr)); gap: 1rem; }
 
 .repo-card {
   position: relative;
