@@ -13,7 +13,7 @@
 
 I take AI from an idea to a product running in production, and own every step in between:
 
-**Vision → data → model → production → monitoring**
+<img src="assets/banners/pipeline.png" alt="Vision → data → model → production → monitoring" width="100%">
 
 - **Vision and research:** read the papers, prototype, and decide what is worth building (computer vision, vision-language models, LLMs, diffusion, agentic RAG systems).
 - **Data:** design datasets, run large-scale annotation, and generate synthetic data (NVIDIA Omniverse) when real data is scarce.
@@ -26,6 +26,8 @@ Background: M.Sc. Computer Science (Ontario Tech, 4.0 GPA), thesis *Parsing Gene
 
 ## Open source
 
+<a href="https://github.com/Precision-AI-Inc"><img src="assets/banners/precision-ai.png" alt="Precision AI" width="100%"></a>
+
 **[Precision AI](https://github.com/Precision-AI-Inc)**: public releases from my work there, also on [Hugging Face](https://huggingface.co/precisionaiinc).
 
 | Repo | What it is | Links |
@@ -36,6 +38,8 @@ Background: M.Sc. Computer Science (Ontario Tech, 4.0 GPA), thesis *Parsing Gene
 | [agristress&#8209;utils](https://github.com/Precision-AI-Inc/agristress-utils) | Utilities for the AgriStress dataset | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agristress-utils?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agristress-utils/)<br>[AgriStress&#8209;500 dataset](https://huggingface.co/datasets/precisionaiinc/AgriStress-500) |
 | [magnidata](https://github.com/Precision-AI-Inc/magnidata) | Data visualization tool | [**Try the live demo**](https://huggingface.co/spaces/precisionaiinc/magnidata) |
 | [pace](https://github.com/Precision-AI-Inc/pace) | Experiment logging and forecaster | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-pace?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-pace/) |
+
+<a href="https://github.com/Lombo-Forge"><img src="assets/banners/lombo-forge.png" alt="Lombo Forge" width="100%"></a>
 
 **[Lombo Forge](https://github.com/Lombo-Forge)**: one of my side projects, and one I've had a lot of fun working on: small apps for Jellyfin media servers. Each one started as a feature for my personal media server, and I've pulled them out so anyone can use them. There is nothing that makes me happier than sharing my work with others and saving someone else the time and effort!
 
