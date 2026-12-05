@@ -37,7 +37,7 @@ Background: M.Sc. Computer Science (Ontario Tech, 4.0 GPA), thesis *Parsing Gene
 | [magnidata](https://github.com/Precision-AI-Inc/magnidata) | Data visualization tool | [Live demo](https://huggingface.co/spaces/precisionaiinc/magnidata) |
 | [pace](https://github.com/Precision-AI-Inc/pace) | Experiment logging and forecaster | [PyPI](https://pypi.org/project/precisionai-pace/) |
 
-**[Lombo Forge](https://github.com/Lombo-Forge)**: small, tested companion apps for self-hosted Jellyfin media servers.
+**[Lombo Forge](https://github.com/Lombo-Forge)**: one of my side projects, and one I've had a lot of fun working on: small apps for Jellyfin media servers. Each one started as a feature for my personal media server, and I've pulled them out so anyone can use them. There is nothing that makes me happier than sharing my work with others and saving someone else the time and effort!
 
 | Repo | What it is |
 |---|---|
