@@ -862,3 +862,11 @@ main.page {
 .note-sub { color: var(--text-muted); }
 @media (prefers-reduced-motion: reduce) { .note-card { transition: none; } }
 .org-head[id] { scroll-margin-top: 5rem; }
+
+/* Publications: poster preview inside each poster card */
+.pub-entry.has-poster { display: grid; grid-template-columns: minmax(0, 20rem) 1fr; gap: 1.6rem; align-items: start; }
+.poster-thumb { display: block; border-radius: calc(var(--radius) - 4px); overflow: hidden; border: 1px solid var(--border); }
+.poster-thumb img { display: block; width: 100%; height: auto; transition: transform 0.2s ease; }
+.poster-thumb:hover img { transform: scale(1.03); }
+@media (max-width: 44rem) { .pub-entry.has-poster { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .poster-thumb img { transition: none; } }
