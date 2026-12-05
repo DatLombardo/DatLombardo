@@ -48,7 +48,7 @@ Background: M.Sc. Computer Science (Ontario Tech, 4.0 GPA), thesis *Parsing Gene
 | [lombo-vault](https://github.com/Lombo-Forge/lombo-vault) | Encrypted config backups with a restore drill |
 | [lombo-farewell](https://github.com/Lombo-Forge/lombo-farewell) | Leaving soon collection for titles scheduled for deletion |
 | [lombo-visa](https://github.com/Lombo-Forge/lombo-visa) | Blocks new sign-ins from abroad, with travel windows |
-| [lombo-gate](https://github.com/Lombo-Forge/lombo-gate) | Approves small Seerr requests by itself and holds big ones for the admin |
+| [lombo-gate](https://github.com/Lombo-Forge/lombo-gate) | Approves small Seerr requests by itself and holds big TV requests for the admin |
 | [lombo-hangup](https://github.com/Lombo-Forge/lombo-hangup) | Frees Live TV tuner slots Jellyfin keeps open after the viewer has gone |
 | [lombo-saga](https://github.com/Lombo-Forge/lombo-saga) | Keeps Kavita collections for book series filled, from rules you write |
 | [lombo-audit](https://github.com/Lombo-Forge/lombo-audit) | Read-only library audit: missing episodes, duplicates, low bitrate, no English, transcodes |
@@ -57,7 +57,7 @@ Background: M.Sc. Computer Science (Ontario Tech, 4.0 GPA), thesis *Parsing Gene
 | [lombo-genres](https://github.com/Lombo-Forge/lombo-genres) | One Jellyfin collection per genre, so TV apps can browse by genre |
 | [lombo-subs](https://github.com/Lombo-Forge/lombo-subs) | Asks Bazarr to search again for titles that have gone without subtitles |
 | [lombo-wrapped](https://github.com/Lombo-Forge/lombo-wrapped) | Monthly and yearly viewing summary, posted to Discord or any webhook |
-| [jellyfin-plugin-lomboshelf](https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf) | Streaming-style Home shelf, genre rows and theme for Jellyfin |
+| [jellyfin-plugin-lomboshelf](https://github.com/Lombo-Forge/jellyfin-plugin-lomboshelf) | Streaming-style Home shelf, collection rows and theme for Jellyfin, as a plugin |
 
 More, with language breakdowns, on the [Development page](https://datlombardo.ca/development.html).
 
