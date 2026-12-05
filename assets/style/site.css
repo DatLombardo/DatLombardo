@@ -139,8 +139,8 @@ h1, h2, h3 {
   background: var(--ember-grad);
 }
 
-/* Wrap the links under the name before they run off the side (5 links need ~840px in one row). */
-@media (max-width: 54rem) {
+/* Wrap the links under the name before they run off the side (6 links need ~920px in one row). */
+@media (max-width: 58rem) {
   .nav-inner { flex-wrap: wrap; padding: 0.6rem 1rem; }
   .site-nav nav { width: 100%; }
   .nav-links { flex-wrap: wrap; padding-bottom: 0.25rem; }
@@ -853,3 +853,19 @@ main.page {
 .spot-title::after { content: " \2197"; color: var(--accent-2); font-size: 1rem; }
 .spot-sub { color: var(--text-muted); font-size: 0.95rem; }
 @media (prefers-reduced-motion: reduce) { .spot { transition: none; } }
+
+/* Case study and notes */
+.prose ul { margin: 0 0 1.35rem; padding-left: 1.2rem; }
+.prose code { font-size: 0.9em; padding: 0.1rem 0.35rem; border-radius: 6px; background: var(--surface); border: 1px solid var(--border); }
+.stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(11rem, 100%), 1fr)); gap: 1rem; margin: 1rem 0 0.5rem; }
+.stat { display: flex; flex-direction: column; gap: 0.2rem; padding: 1.1rem 1.25rem; border-radius: var(--radius); border: 1px solid var(--border-strong); background: linear-gradient(150deg, var(--surface-2), var(--surface)); }
+.stat b { font-size: 2.2rem; font-weight: 850; letter-spacing: -0.04em; line-height: 1; background: var(--ember-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.stat span { color: var(--text-muted); font-size: 0.92rem; }
+.note-meta { color: var(--text-muted); font-size: 0.92rem; }
+.note-list { display: grid; gap: 1rem; }
+.note-card { display: flex; flex-direction: column; gap: 0.3rem; padding: 1.3rem 1.5rem; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); color: var(--text); transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease; }
+.note-card:hover { text-decoration: none; transform: translateY(-3px); border-color: var(--accent); box-shadow: var(--accent-glow); }
+.note-card time { font-size: 0.8rem; color: var(--accent-2); font-weight: 650; }
+.note-title { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.02em; }
+.note-sub { color: var(--text-muted); }
+@media (prefers-reduced-motion: reduce) { .note-card { transition: none; } }
