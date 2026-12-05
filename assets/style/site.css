@@ -830,3 +830,6 @@ main.page {
 
 /* full-bleed square badge (Explorer Robotics) */
 .cv-logo-badge { padding: 0.15rem; }
+
+/* Lombo Forge cards: the app's own banner across the top of the card */
+.repo-banner { display: block; width: calc(100% + 2.8rem); max-width: none; height: auto; aspect-ratio: 4 / 1; margin: -1.35rem -1.4rem 0.2rem; border-radius: var(--radius) var(--radius) 0 0; border-bottom: 1px solid var(--border); }
