@@ -145,6 +145,8 @@ h1, h2, h3 {
   .site-nav nav { width: 100%; }
   .nav-links { flex-wrap: wrap; padding-bottom: 0.25rem; }
 }
+/* On phones the wrapped nav is three rows: let it scroll away instead of pinning a fifth of the screen. */
+@media (max-width: 44rem) { .site-nav { position: static; } }
 
 /* --------------------------------------------------------------------------
    Landing hero: asymmetric split over the nebula video
