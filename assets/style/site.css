@@ -861,3 +861,4 @@ main.page {
 .note-title { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.02em; }
 .note-sub { color: var(--text-muted); }
 @media (prefers-reduced-motion: reduce) { .note-card { transition: none; } }
+.org-head[id] { scroll-margin-top: 5rem; }
