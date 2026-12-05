@@ -30,12 +30,12 @@ Background: M.Sc. Computer Science (Ontario Tech, 4.0 GPA), thesis *Parsing Gene
 
 | Repo | What it is | Links |
 |---|---|---|
-| [agrieval](https://github.com/Precision-AI-Inc/agrieval) | Agricultural embedding evaluation API | [![PyPI downloads](https://img.shields.io/pypi/dm/precisionai-agrieval?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agrieval/) |
-| [agritune](https://github.com/Precision-AI-Inc/agritune) | Train and evaluate segmentation decoders on frozen ViT encoder features | [![PyPI downloads](https://img.shields.io/pypi/dm/precisionai-agritune?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agritune/) |
+| [agrieval](https://github.com/Precision-AI-Inc/agrieval) | Agricultural embedding evaluation API | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agrieval?label=PyPI%20downloads&color=FF6A1A)](https://pypi.org/project/precisionai-agrieval/) |
+| [agritune](https://github.com/Precision-AI-Inc/agritune) | Train and evaluate segmentation decoders on frozen ViT encoder features | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agritune?label=PyPI%20downloads&color=FF6A1A)](https://pypi.org/project/precisionai-agritune/) |
 | [agriemb](https://github.com/Precision-AI-Inc/agriemb) | Examples for the Precision AI embedding public release | - |
-| [agristress-utils](https://github.com/Precision-AI-Inc/agristress-utils) | Utilities for the AgriStress dataset | [![PyPI downloads](https://img.shields.io/pypi/dm/precisionai-agristress-utils?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-agristress-utils/) · [AgriStress-500](https://huggingface.co/datasets/precisionaiinc/AgriStress-500) |
+| [agristress-utils](https://github.com/Precision-AI-Inc/agristress-utils) | Utilities for the AgriStress dataset | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-agristress-utils?label=PyPI%20downloads&color=FF6A1A)](https://pypi.org/project/precisionai-agristress-utils/) · [AgriStress-500](https://huggingface.co/datasets/precisionaiinc/AgriStress-500) |
 | [magnidata](https://github.com/Precision-AI-Inc/magnidata) | Data visualization tool | [**Try the live demo**](https://huggingface.co/spaces/precisionaiinc/magnidata) |
-| [pace](https://github.com/Precision-AI-Inc/pace) | Experiment logging and forecaster | [![PyPI downloads](https://img.shields.io/pypi/dm/precisionai-pace?label=PyPI&color=FF6A1A)](https://pypi.org/project/precisionai-pace/) |
+| [pace](https://github.com/Precision-AI-Inc/pace) | Experiment logging and forecaster | [![PyPI downloads](https://img.shields.io/pepy/dt/precisionai-pace?label=PyPI%20downloads&color=FF6A1A)](https://pypi.org/project/precisionai-pace/) |
 
 **[Lombo Forge](https://github.com/Lombo-Forge)**: one of my side projects, and one I've had a lot of fun working on: small apps for Jellyfin media servers. Each one started as a feature for my personal media server, and I've pulled them out so anyone can use them. There is nothing that makes me happier than sharing my work with others and saving someone else the time and effort!
 
