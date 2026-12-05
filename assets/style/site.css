@@ -833,3 +833,13 @@ main.page {
 
 /* Lombo Forge cards: the app's own banner across the top of the card */
 .repo-banner { display: block; width: calc(100% + 2.8rem); max-width: none; height: auto; aspect-ratio: 4 / 1; margin: -1.35rem -1.4rem 0.2rem; border-radius: var(--radius) var(--radius) 0 0; border-bottom: 1px solid var(--border); }
+
+/* Development page: latest Lombo Forge releases (scripts/update_releases.py) */
+.releases { margin: 0 0 1.5rem; }
+.releases h3 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent-2); margin: 0 0 0.6rem; }
+.release-strip { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+.release-strip li { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.35rem 0.4rem 0.35rem 0.85rem; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; font-size: 0.85rem; }
+.release-strip a { color: var(--text); }
+.release-strip a b { font-weight: 700; }
+.release-strip a:hover { text-decoration: none; color: var(--accent); }
+.release-strip time { padding: 0.15rem 0.55rem; border-radius: 999px; background: var(--accent-soft); color: var(--text-muted); font-size: 0.78rem; white-space: nowrap; }
